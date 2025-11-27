@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Youtube</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+    <header
+        class="fixed top-0 right-0 left-0 bg-white z-50 px-4 py-2 flex items-center justify-between border-b border-gray-200">
+        <div class="flex items-center gap-4">
+            <button class="p-2 hover:bg-gray-100 cursor-pointer">
+                <i class="ri-menu-line text-xl"></i>
+            </button>
+            <div class="flex items-center gap-1 cursor-pointer">
+                <i class="ri-youtube-fill text-3xl text-red-600"></i>
+                <span class="text-xl font-semibold">Youtube</span>
+                <span class="text-[10px] text-gray-600">AO</span>
+            </div>
+        </div>
+
+        <form class="flex-1 max-w-2xl mx-4 flex">
+            <input type="text" placeholder="Pesquisar" class="flex-1 px-4 py-2 border border-gray-300 rounded-l-full">
+            <button class="px-6 py-4 bg-gray-50 border border-l-0 border-gray-300 rounded-r-full">
+                <i class="ri-search-line"></i>
+            </button>
+            <button class="ml-2 px-6 py-2 bg-gray-100 border rounded-full hover:bg-gray-200">
+                <i class="ri-mic-line"></i>
+            </button>
+        </form>
+
+        <div class="flex items-center gap-2">
+            <button class="p-2 hover:bg-gray-100 rounded-full">
+                <i class="ri-video-add-line"></i>
+            </button>
+            <button class="p-2 hover:bg-gray-100 rounded-full">
+                <i class="ri-notification-3-line"></i>
+            </button>
+            <button class="ml-2 w-8 h-8 bg-red-600 rounded-full text-white font-semibold">
+                R
+            </button>
+        </div>
+    </header>
+
+    <div class="flex pt-14">
+        <aside class="fixed left-0 top-14 w-60 bg-white overflow-y-auto py-6">
+            <nav class="space-y-1">
+                <a href="" class="flex items-center gap-6 px-6 py-2 bg-gray-100 hover:bg-gray-100">
+                    <i class="ri-home-4-fill text-xl"></i>
+                    <span class="font-semibold">Início</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-compass-3-line"></i>
+                    <span class="font-semibold">Explorar</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-play-list-2-line"></i>
+                    <span class="font-semibold">Incrições</span>
+                </a>
+
+                <hr class="mx-  my-3 text-gray-200">
+
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-history-line"></i>
+                    <span class="font-semibold">Histórico</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-time-line"></i>
+                    <span class="font-semibold">Assistir mais tarde</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <i class="ri-thumb-up-line"></i>
+                    <span class="font-semibold">Videos Marcados</span>
+                </a>
+
+                <hr class="mx-6 my-3 text-gray-200">
+
+                <h3 class="px-6 py-2 text-sm font-medium text-gray-900">Inscrições</h3>
+
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-red-500 rounded-full"></div>
+                    <span class="text-sm font-medium">Tech Channel</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-green-500 rounded-full"></div>
+                    <span class="text-sm font-medium">Agro Channel</span>
+                </a>
+                <a href="" class="flex items-center gap-6 px-6 py-2 hover:bg-gray-100">
+                    <div class="w-6 h-6 bg-blue-500 rounded-full"></div>
+                    <span class="text-sm font-medium">Game Channel</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="flex-1 ml-60 p-6">
+            <div class="flex gap-3 mb-6 overflow-x-auto pb-2 pt-4">
+                <button
+                    class="px-3 py-1 bg-gray-900 text-white rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Tudo</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Musica</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Filmes</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Jogos</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Programação</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Podcasts</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Culinári</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Notícias</button>
+                <button
+                    class="px-3 py-1 bg-gray-100 text-black rounded-lg text-sm whitespace-nowrap hover:bg-gray-300 cursor-pointer">Sports</button>
+            </div>
+
+            <div class="grid grid-cols-4 gap-4" id="videos"></div>
+        </main>
+
+    </div>
+</body>
+
+
+<script>
+    // 1. Correção: O array agora é declarado como 'videos' (minúsculo)
+    const videos = [
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso CSS", channel: "Le N Da", views: "200mil", time: "há 1 dia", Duration: "15:20" },
+        { title: "Curso JS", channel: "Le N Da", views: "500mil", time: "hoje", Duration: "20:00" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" },
+        { title: "Curso HTML", channel: "Le N Da", views: "130mil", time: "há 2 dias", Duration: "10:34" }
+    ];
+
+    const container = document.getElementById("videos");
+
+    // 2. O loop agora funciona corretamente com 'videos' (minúsculo)
+    // https://picsum.photos/ para gerar fotos aleatórias
+    //remixicon biblioteca de icons dratis veio do https://www.jsdelivr.com/package/npm/remixicon
+    videos.forEach((video, i) => {
+        const videoCard = document.createElement('article');
+
+        videoCard.className = 'cursor-pointer flex flex-col gap-2';
+
+        videoCard.innerHTML = `
+        <div class="relative bg-gray-200 rounded-xl overflow-hidden aspect-video">
+            <img src="https://picsum.photos/320/180?random=${i}" class="w-full h-full object-cover" alt="${video.title}">
+            <span class="absolute bottom-2 right-2 bg-black text-white text-xs px-1 rounded">${video.Duration}</span>
+        </div>
+        <div class="flex gap-2">
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex-shrink-0"></div>
+            <div>
+                <h3 class="font-semibold text-sm leading-tight">${video.title}</h3>
+                <p class="text-xs text-gray-600 mt-1">${video.channel}</p>
+                <p class="text-xs text-gray-600">${video.views} • ${video.time}</p>
+            </div>
+        </div>
+        `;
+
+        container.appendChild(videoCard);
+    });
+
+</script>
+
+</html>
